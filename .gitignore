@@ -1,0 +1,32 @@
+# Unity generated folders
+Library/
+Temp/
+Logs/
+UserSettings/
+MemoryCaptures/
+obj/
+Build/
+Builds/
+[Bb]uild/
+[Bb]uilds/
+
+# Visual Studio files
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+*.unityproj
+
+# Unity Crash Reports
+sysinfo.txt
